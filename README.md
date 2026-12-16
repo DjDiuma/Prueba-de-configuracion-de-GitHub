@@ -1,1 +1,2 @@
-# Pruega-de-configuracion-de-GitHub
+# Prueba-de-configuracion-de-GitHub
+Repositorio de Prueba para Actividade1 IDEs
